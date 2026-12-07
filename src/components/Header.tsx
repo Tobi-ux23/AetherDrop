@@ -1,4 +1,4 @@
-import { QrCode, ShieldCheck, LogOut, PlusCircle } from 'lucide-react';
+import { QrCode, LogOut, PlusCircle } from 'lucide-react';
 
 interface HeaderProps {
   activeTab: 'transfer' | 'devices' | 'history' | 'security';
@@ -31,9 +31,11 @@ export const Header: React.FC<HeaderProps> = ({
           onClick={() => setActiveTab('transfer')}
           className="flex items-center gap-2.5 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 rounded-lg p-1"
         >
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-cyan-600 to-indigo-600 flex items-center justify-center text-white shadow-sm shadow-cyan-500/20">
-            <ShieldCheck className="w-4 h-4" />
-          </div>
+          <img
+            src="/ar-logo.png"
+            alt="AetherDrop"
+            className="w-8 h-8 rounded-lg object-contain ring-1 ring-white/15 shadow-sm shadow-black/40 group-hover:scale-105 transition-transform"
+          />
           <div className="flex flex-col">
             <span className="text-base font-bold tracking-tight text-white group-hover:text-cyan-300 transition-colors whitespace-nowrap shrink-0">
               AetherDrop

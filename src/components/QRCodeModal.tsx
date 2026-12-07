@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
-import { X, Check, Copy, Smartphone } from 'lucide-react';
+import { X, Check, Copy } from 'lucide-react';
 
 interface QRCodeModalProps {
   isOpen: boolean;
@@ -52,9 +52,11 @@ export const QRCodeModal: React.FC<QRCodeModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between pb-3 border-b border-slate-800">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-cyan-950 border border-cyan-800/80 flex items-center justify-center text-cyan-400">
-              <Smartphone className="w-4 h-4" />
-            </div>
+            <img
+              src="/ar-logo.png"
+              alt="AetherDrop"
+              className="w-8 h-8 rounded-lg object-contain ring-1 ring-white/15 shadow-sm shadow-black/40"
+            />
             <div>
               <h3 className="text-sm font-bold text-slate-100">
                 Connect Phone or PC

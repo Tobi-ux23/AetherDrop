@@ -1,12 +1,15 @@
 import React from 'react';
-import { Shield } from 'lucide-react';
 
 export const SecurityGuide: React.FC = () => {
   return (
     <div className="w-full bg-slate-900/60 border border-slate-800 rounded-2xl p-6 md:p-8 shadow-xl space-y-6">
       <div>
-        <h3 className="text-lg font-bold text-slate-100 flex items-center gap-2">
-          <Shield className="w-5 h-5 text-cyan-400" />
+        <h3 className="text-lg font-bold text-slate-100 flex items-center gap-2.5">
+          <img
+            src="/ar-logo.png"
+            alt="AetherDrop"
+            className="w-6 h-6 rounded-md object-contain ring-1 ring-white/15"
+          />
           <span>How AetherDrop Protects Your Privacy</span>
         </h3>
         <p className="text-xs md:text-sm text-slate-400 mt-1 max-w-2xl">

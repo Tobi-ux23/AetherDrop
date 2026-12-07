@@ -42,7 +42,12 @@ export const RoomSelector: React.FC<RoomSelectorProps> = ({
   return (
     <div className="w-full max-w-4xl mx-auto py-4 md:py-8 space-y-8 animate-in fade-in duration-200">
       {/* Hero Headline */}
-      <div className="text-center">
+      <div className="text-center flex flex-col items-center">
+        <img
+          src="/ar-logo.png"
+          alt="AetherDrop"
+          className="w-16 h-16 sm:w-20 sm:h-20 object-contain mb-4 rounded-2xl ring-1 ring-white/15 shadow-xl shadow-black/40"
+        />
         <h1 className="text-2xl sm:text-4xl font-bold tracking-tight text-white max-w-xl mx-auto" style={{ textWrap: 'balance' }}>
           Transfer files securely between Devices
         </h1>

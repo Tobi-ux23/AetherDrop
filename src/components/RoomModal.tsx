@@ -44,9 +44,16 @@ export const RoomModal: React.FC<RoomModalProps> = ({
       >
         {/* Header */}
         <div className="flex items-center justify-between pb-3 border-b border-slate-800">
-          <h3 className="text-sm font-bold text-slate-100">
-            {currentRoomId ? 'Switch or Join Room' : 'Start Transfer Room'}
-          </h3>
+          <div className="flex items-center gap-2.5">
+            <img
+              src="/ar-logo.png"
+              alt="AetherDrop"
+              className="w-7 h-7 rounded-lg object-contain ring-1 ring-white/15 shadow-sm shadow-black/40"
+            />
+            <h3 className="text-sm font-bold text-slate-100">
+              {currentRoomId ? 'Switch or Join Room' : 'Start Transfer Room'}
+            </h3>
+          </div>
           <button
             onClick={onClose}
             className="p-1 rounded-lg text-slate-400 hover:text-slate-200 hover:bg-slate-800"
